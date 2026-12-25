@@ -1,5 +1,7 @@
 # The connective constant of non-simple transitive graphs of degree five
 
+Zenodo: [doi:10.5281/zenodo.24310112](https://doi.org/10.5281/zenodo.24310112) (all versions).
+
 Yitzchak Shmalo
 
 Grimmett and Li (Combinatorica 35 (2015), 279–294) proved that the connective constant μ of an infinite, connected,
