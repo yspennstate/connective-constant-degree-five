@@ -15,7 +15,7 @@ it.
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf` – the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24441917)) – the paper.
 - `code/delta5_check.py` – the program of Section 5 (Python 3, standard library only).
 - `code/delta5_check.out` – its output.
 - `SHA256SUMS` – checksums of the files above.
